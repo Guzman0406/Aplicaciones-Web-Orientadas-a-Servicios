@@ -5,6 +5,9 @@ require("dotenv").config();
 
 app.use(cors());
 
+// En la tarde yo y dios sabiamos como funcionaba todo el código
+// siendo las 3 de la madrugada ya solo dios sabe como funciona
+
 // Ruta dinamica para la API
 app.get('/api/:category', async (req, res) => {
     const category = req.params.category;
