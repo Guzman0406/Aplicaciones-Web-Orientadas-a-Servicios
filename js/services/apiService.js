@@ -1,4 +1,4 @@
-const BASE_URL = 'http://localhost:3000/api'
+const BASE_URL = 'https://final-space-backend.onrender.com/api'
 
 // Traer los personajes
 export async function GETCharacters() {
