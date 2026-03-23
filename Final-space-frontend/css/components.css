@@ -1,0 +1,17 @@
+/*
+Estilos para las cards
+*/
+
+.card {
+    border: 1px solid #ccc; /* Color de borde */
+    border-radius: 5px; /* Bordecito */
+    padding: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.bottons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}

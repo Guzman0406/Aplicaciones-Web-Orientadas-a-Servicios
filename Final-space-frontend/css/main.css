@@ -1,0 +1,7 @@
+.grid-container {
+    display: grid;
+    /* Columnas automaticas */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px; /* Espaciado entre las cards */
+    padding: 20px;
+}
